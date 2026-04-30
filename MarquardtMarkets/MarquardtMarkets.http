@@ -1,0 +1,6 @@
+@MarquardtMarkets_HostAddress = http://localhost:5270
+
+GET {{MarquardtMarkets_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
